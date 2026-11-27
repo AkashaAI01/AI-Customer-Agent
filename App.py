@@ -10,7 +10,7 @@ from src.utils.llm import (
     generate_chat_title
 )
 from datetime import datetime
-from st_copy import copy_button
+
 
 from src.utils.chat_history import (
     initialize_database,
