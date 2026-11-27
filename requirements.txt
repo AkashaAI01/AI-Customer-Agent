@@ -36,3 +36,5 @@ python-dotenv
 
 # 9. Testing
 pytest
+
+st-copy
