@@ -1,0 +1,38 @@
+
+# =================================
+# TRENDORA AI CUSTOMER SUPPORT
+# Project Dependencies
+# =================================
+
+# 1. Frontend
+streamlit
+
+# 2. LangChain Framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# 3. Groq LLM Integration
+langchain-groq
+
+# 4. Vector Database
+chromadb
+langchain-chroma
+
+# 5. Embeddings
+sentence-transformers
+langchain-huggingface
+
+# 6. Document Processing
+pypdf
+docx2txt
+
+# 7. Data Processing
+pandas
+
+# 8. Environment Variables
+python-dotenv
+
+# 9. Testing
+pytest
